@@ -1,0 +1,28 @@
+{
+  "name": "Whitechain",
+  "chain": "WCH",
+  "rpc": ["https://rpc.whitechain.io", "https://rpc.ankr.com/whitechain"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "WhiteBIT Coin",
+    "symbol": "WBT",
+    "decimals": 18
+  },
+  "infoURL": "https://whitechain.io",
+  "shortName": "wch",
+  "chainId": 1875,
+  "networkId": 1875,
+  "icon": "whitechain",
+  "explorers": [
+    {
+      "name": "whitechain-explorer",
+      "url": "https://explorer.whitechain.io",
+      "standard": "EIP3091"
+    }
+  ],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-1",
+    "bridges": [{ "url": "https://bridge.whitechain.io" }]
+  }
+}

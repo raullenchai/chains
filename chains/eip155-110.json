@@ -1,0 +1,24 @@
+{
+  "name": "SwissLedger",
+  "chain": "SWISS",
+  "rpc": ["https://swiss-ledger-rpc.noku.io"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "SWISS",
+    "symbol": "SWISS",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }],
+  "infoURL": "https://ledger.swiss",
+  "shortName": "swissledger",
+  "chainId": 110,
+  "networkId": 110,
+  "redFlags": ["reusedChainId"],
+  "explorers": [
+    {
+      "name": "Explorer",
+      "url": "https://explorer.ledger.swiss",
+      "standard": "EIP3091"
+    }
+  ]
+}
